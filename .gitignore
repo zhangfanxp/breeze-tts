@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# UV
+.uv/
+uv.lock
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Runtime / temporary files
+tmp/
+temp/
+.cache/
+.gradio/
+
+# Generated audio
+output/
+outputs/
+audio_output/
+generated/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.aac
+*.ogg
+
+# User reference audio / private test data
+reference/
+references/
+ref_audio/
+input/
+inputs/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Hugging Face local cache if created in project
+huggingface/
+hf_cache/
+models/
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Coverage / tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
